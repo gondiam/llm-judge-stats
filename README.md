@@ -15,7 +15,7 @@ correction for having tried six prompts. This package answers four questions:
 4. **For the report:** what can I honestly say in one paragraph?
 
 ```
-pip install git+https://github.com/gondiam/llm-judge-stats
+pip install llm-judge-stats
 ```
 
 ## The example that hurts
